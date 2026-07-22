@@ -1,0 +1,6 @@
+Customer_ID,Name,Region,Revenue,Sale_Date,Notes
+1.0, Alice ,west,1000.0,2024-01-01,x
+2.0,BOB,SOUTH,,2024/02/03,y
+2.0,BOB,SOUTH,,2024/02/03,y
+4.0,Charlie,North,2500.0,invalid,z
+,david,west,1800.0,2024-05-10,k
